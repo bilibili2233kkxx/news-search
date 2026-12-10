@@ -1,0 +1,5 @@
+[project]
+name = "global-news-brief"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["beautifulsoup4", "defusedxml", "fastapi", "uvicorn"]
